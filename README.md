@@ -29,6 +29,12 @@ You can install the dependencies directly via:
 pip install -r requirements.txt
 ```
 
+**Vector Database Download**
+Before running the pipeline, you need to download the pre-computed vector database needed for Retrieval Augmented Generation:
+1. Download the contents from this Google Drive link: [Vector DB Storage](https://drive.google.com/drive/folders/1XYIzAQhCgzZAu2Rc68nktmlkn0Lx9zcF?usp=sharing)
+2. Create a folder named `vector_db` in the root of the cloned project repository.
+3. Place all downloaded files inside this `vector_db` folder.
+
 Make sure you have [Ollama](https://ollama.com/) installed and running locally (`ollama serve`).
 Pull the required LLMs beforehand:
 ```bash
